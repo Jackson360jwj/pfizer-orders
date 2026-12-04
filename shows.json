@@ -3592,7 +3592,7 @@
   {
    "key": "SABCS",
    "name": "SABCS",
-   "api": "yes",
+   "api": "check",
    "api_last_year": 2026,
    "image_last_year": null,
    "list_import_last_year": null,
@@ -3610,10 +3610,10 @@
   {
    "key": "SABCS PT",
    "name": "SABCS PT",
-   "api": "yes",
-   "api_last_year": 2026,
+   "api": "list_only",
+   "api_last_year": null,
    "image_last_year": null,
-   "list_import_last_year": null,
+   "list_import_last_year": 2026,
    "provider": null
   },
   {
